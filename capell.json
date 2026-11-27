@@ -6,6 +6,7 @@
     "kind": "package",
     "capellApiVersion": "^1.0",
     "version": "1.0.0",
+    "launchStatus": "preview",
     "description": "Your own poster image with a Play button, loading the YouTube video only when a visitor presses it.",
     "product": {
         "group": "Capell Essentials",

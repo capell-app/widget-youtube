@@ -49,6 +49,9 @@
             "class": "Capell\\WidgetYouTube\\WidgetYouTubeContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,

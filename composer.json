@@ -2,7 +2,7 @@
     "name": "capell-app/widget-youtube",
     "description": "YouTube widget for Capell pages showing your own poster image and loading the video only when a visitor presses play. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",

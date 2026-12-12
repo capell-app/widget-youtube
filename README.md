@@ -11,7 +11,7 @@ Your site may run Privacy Centre, which asks visitors for their cookie choices. 
 Once someone presses play, the video starts right there on the page. It plays in YouTube's privacy-enhanced mode, which reduces YouTube's tracking but doesn't remove it, and YouTube may still store things in the browser. When the video ends, the suggestions come from the same channel as the one just played.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-youtube).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-youtube).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/admin ^1.0`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/layout-builder ^1.0.44`, `spatie/laravel-package-tools ^1.0`.
 - **Install:** `composer require capell-app/widget-youtube:@beta`.
 
